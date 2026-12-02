@@ -1,6 +1,6 @@
 # US case law: The intermediate appellate courts of Michigan
 
-Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the intermediate appellate courts of Michigan, United States, which global-law reads at `united-states/michigan-appellate/caselaw/`.
+Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the intermediate appellate courts of Michigan, United States, which global-law reads at `united-states/michigan/appellate/caselaw/`.
 
 Every published opinion of the intermediate appellate courts of Michigan in the Caselaw Access Project, as a git history: one file per decision, one commit
 per decision, dated the day it was decided. 26,768 decisions from 1888-11-21 to the end of the source (Mich. App., N.W.2d).
